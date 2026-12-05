@@ -29,7 +29,7 @@ CREATE TABLE categories (
         CHECK (length(trim(name)) > 0),
 
     CONSTRAINT chk_categories_type
-        CHECK (type IN ('INCOME', 'EXPENSE'))
+        CHECK (type IN ('INCOME', 'EXPENSE')),
 
     CONSTRAINT uq_categories_user_id_type
         UNIQUE (user_id, id, type)
@@ -43,7 +43,3 @@ CREATE INDEX idx_categories_user
 
 CREATE INDEX idx_categories_user_type
     ON categories(user_id, type);
-
-CREATE INDEX idx_transactions_user_payment_date
-    ON transactions(user_id, payment_date DESC)
-    WHERE status = 'COMPLETED';

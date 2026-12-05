@@ -97,3 +97,7 @@ CREATE INDEX idx_transactions_user_status
 
 CREATE INDEX idx_transactions_user_type_date
     ON transactions(user_id, type, transaction_date DESC);
+
+CREATE INDEX idx_transactions_user_payment_date
+    ON transactions(user_id, payment_date DESC)
+    WHERE status = 'COMPLETED';
