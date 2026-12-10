@@ -72,6 +72,24 @@ public class Transfer {
         this.description = description;
     }
 
+    public Transfer(
+            User user,
+            Account sourceAccount,
+            Account destinationAccount,
+            BigDecimal amount,
+            LocalDate transferDate,
+            String description,
+            TransferStatus status
+    ) {
+        this.user = user;
+        this.sourceAccount = sourceAccount;
+        this.destinationAccount = destinationAccount;
+        this.amount = amount;
+        this.transferDate = transferDate;
+        this.description = description;
+        this.status = status;
+    }
+
     @PrePersist
     protected void onCreate() {
         this.createdAt = Instant.now();

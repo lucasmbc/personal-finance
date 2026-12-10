@@ -1,5 +1,7 @@
-package io.github.lucasmbc.personalfinance.account.entity;
+package io.github.lucasmbc.personalfinance.accountbalance.entity;
 
+import io.github.lucasmbc.personalfinance.account.entity.Account;
+import io.github.lucasmbc.personalfinance.account.entity.AccountType;
 import io.github.lucasmbc.personalfinance.category.entity.Category;
 import io.github.lucasmbc.personalfinance.category.entity.CategoryType;
 import io.github.lucasmbc.personalfinance.config.AbstractIntegrationTest;
