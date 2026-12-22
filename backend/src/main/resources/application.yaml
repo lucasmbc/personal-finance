@@ -2,6 +2,12 @@ spring:
   application:
     name: personal-finance-api
 
+  security:
+    jwt:
+      secret: ${JWT_SECRET}
+      issuer: personal-finance-api
+      refresh-token-expiration-ms: 900000 # 15 minutos
+
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5433/personal_finance}
     username: ${DB_USERNAME:finance_user}
