@@ -39,4 +39,11 @@ public interface CategoryRepository extends JpaRepository<Category, UUID> {
             CategoryType type,
             UUID userId
     );
+
+    boolean existsByNameIgnoreCaseAndTypeAndUser_IdAndIdNot(
+            String name,
+            CategoryType type,
+            UUID userId,
+            UUID categoryId
+    );
 }
